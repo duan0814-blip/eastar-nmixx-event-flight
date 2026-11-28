@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 03:07:15",
+  "last_updated": "2026-11-29 04:07:14",
   "HL8717": [
     {
       "date": "28 Nov 2026",
@@ -2031,7 +2031,7 @@
       "from": "Chiang Mai(CNX)",
       "to": "Seoul(ICN)",
       "flight": "ZE518",
-      "flight_time": "—"
+      "flight_time": "4:28"
     },
     {
       "date": "28 Nov 2026",
@@ -4042,7 +4042,7 @@
       "from": "Shanghai(PVG)",
       "to": "Seoul(ICN)",
       "flight": "ZE872",
-      "flight_time": "—"
+      "flight_time": "1:22"
     },
     {
       "date": "28 Nov 2026",
