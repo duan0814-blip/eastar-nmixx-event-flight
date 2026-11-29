@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29 15:07:15",
+  "last_updated": "2026-11-29 16:07:17",
   "HL8717": [
     {
       "date": "29 Nov 2026",
       "from": "Xiamen(XMN)",
       "to": "Seoul(ICN)",
       "flight": "ZE892",
-      "flight_time": "—"
+      "flight_time": "2:24"
     },
     {
       "date": "29 Nov 2026",
@@ -8127,7 +8127,7 @@
       "from": "Seoul(ICN)",
       "to": "Osaka(KIX)",
       "flight": "ZE613",
-      "flight_time": "—"
+      "flight_time": "1:20"
     },
     {
       "date": "29 Nov 2026",
