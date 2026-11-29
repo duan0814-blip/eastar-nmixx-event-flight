@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 01:39:18",
+  "last_updated": "2026-11-30 02:07:17",
   "HL8717": [
     {
       "date": "29 Nov 2026",
@@ -6153,6 +6153,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "29 Nov 2026",
+      "from": "Phu Quoc(PQC)",
+      "to": "Busan(PUS)",
+      "flight": "ZE982",
+      "flight_time": "—"
+    },
     {
       "date": "29 Nov 2026",
       "from": "Busan(PUS)",
