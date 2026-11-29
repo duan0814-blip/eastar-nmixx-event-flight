@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 17:07:24",
+  "last_updated": "2026-11-29 18:07:16",
   "HL8717": [
     {
       "date": "29 Nov 2026",
@@ -4072,6 +4072,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "29 Nov 2026",
+      "from": "Tokyo(NRT)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE604",
+      "flight_time": "—"
+    },
     {
       "date": "29 Nov 2026",
       "from": "Seoul(ICN)",
