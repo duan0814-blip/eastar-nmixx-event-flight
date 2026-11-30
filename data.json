@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-30 15:53:48",
+  "last_updated": "2026-11-30 16:07:17",
   "HL8717": [
     {
       "date": "30 Nov 2026",
       "from": "Seoul(ICN)",
       "to": "Kagoshima(KOJ)",
       "flight": "ZE651",
-      "flight_time": "—"
+      "flight_time": "1:10"
     },
     {
       "date": "30 Nov 2026",
@@ -6223,6 +6223,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "30 Nov 2026",
+      "from": "Osaka(KIX)",
+      "to": "Busan(PUS)",
+      "flight": "ZE916",
+      "flight_time": "—"
+    },
     {
       "date": "30 Nov 2026",
       "from": "Busan(PUS)",
