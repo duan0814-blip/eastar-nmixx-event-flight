@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 11:07:27",
+  "last_updated": "2026-11-30 12:07:18",
   "HL8717": [
     {
       "date": "30 Nov 2026",
@@ -4121,6 +4121,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "30 Nov 2026",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE647",
+      "flight_time": "—"
+    },
     {
       "date": "30 Nov 2026",
       "from": "Yantai(YNT)",
