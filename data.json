@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 07:56:46",
+  "last_updated": "2026-11-30 08:07:18",
   "HL8717": [
     {
       "date": "29 Nov 2026",
@@ -6168,7 +6168,7 @@
   ],
   "HL8543": [
     {
-      "date": "29 Nov 2026",
+      "date": "30 Nov 2026",
       "from": "Busan(PUS)",
       "to": "Okinawa(OKA)",
       "flight": "ZE963",
@@ -6201,6 +6201,13 @@
       "to": "Xiamen(XMN)",
       "flight": "ZE975",
       "flight_time": "2:36"
+    },
+    {
+      "date": "29 Nov 2026",
+      "from": "Busan(PUS)",
+      "to": "Okinawa(OKA)",
+      "flight": "ZE963",
+      "flight_time": "—"
     },
     {
       "date": "28 Nov 2026",
