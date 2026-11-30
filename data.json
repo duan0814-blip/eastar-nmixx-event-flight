@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 06:07:17",
+  "last_updated": "2026-12-01 07:07:26",
   "HL8717": [
     {
       "date": "30 Nov 2026",
@@ -2098,6 +2098,13 @@
   "HL8599": [
     {
       "date": "30 Nov 2026",
+      "from": "Seoul(ICN)",
+      "to": "Tokyo(NRT)",
+      "flight": "ZE605",
+      "flight_time": "—"
+    },
+    {
+      "date": "30 Nov 2026",
       "from": "Tokyo(NRT)",
       "to": "Seoul(ICN)",
       "flight": "ZE608",
@@ -4163,6 +4170,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "30 Nov 2026",
+      "from": "Seoul(ICN)",
+      "to": "Yantai(YNT)",
+      "flight": "ZE817",
+      "flight_time": "—"
+    },
     {
       "date": "30 Nov 2026",
       "from": "Chiang Mai(CNX)",
@@ -6270,7 +6284,7 @@
       "from": "Phu Quoc(PQC)",
       "to": "Busan(PUS)",
       "flight": "ZE982",
-      "flight_time": "—"
+      "flight_time": "4:54"
     },
     {
       "date": "30 Nov 2026",
