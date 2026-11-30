@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-01 01:07:20",
+  "last_updated": "2026-12-01 02:07:16",
   "HL8717": [
     {
       "date": "30 Nov 2026",
       "from": "Seoul(ICN)",
       "to": "Nha Trang(CXR)",
       "flight": "ZE561",
-      "flight_time": "—"
+      "flight_time": "5:25"
     },
     {
       "date": "30 Nov 2026",
@@ -6260,6 +6260,13 @@
   "HL8543": [
     {
       "date": "30 Nov 2026",
+      "from": "Phu Quoc(PQC)",
+      "to": "Busan(PUS)",
+      "flight": "ZE982",
+      "flight_time": "—"
+    },
+    {
+      "date": "30 Nov 2026",
       "from": "Busan(PUS)",
       "to": "Phu Quoc(PQC)",
       "flight": "ZE981",
@@ -8318,6 +8325,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "30 Nov 2026",
+      "from": "Shanghai(PVG)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE872",
+      "flight_time": "—"
+    },
     {
       "date": "30 Nov 2026",
       "from": "Seoul(ICN)",
