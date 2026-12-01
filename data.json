@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 23:07:17",
+  "last_updated": "2026-12-02 00:07:18",
   "HL8717": [
     {
       "date": "01 Dec 2026",
@@ -6361,7 +6361,7 @@
       "from": "Busan(PUS)",
       "to": "Phu Quoc(PQC)",
       "flight": "ZE981",
-      "flight_time": "—"
+      "flight_time": "5:19"
     },
     {
       "date": "01 Dec 2026",
@@ -8444,6 +8444,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "01 Dec 2026",
+      "from": "Chiang Mai(CNX)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE518",
+      "flight_time": "—"
+    },
     {
       "date": "01 Dec 2026",
       "from": "Seoul(ICN)",
