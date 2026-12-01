@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-01 17:07:16",
+  "last_updated": "2026-12-01 18:07:30",
   "HL8717": [
+    {
+      "date": "01 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE649",
+      "flight_time": "—"
+    },
     {
       "date": "01 Dec 2026",
       "from": "Fukuoka(FUK)",
@@ -2110,6 +2117,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "01 Dec 2026",
+      "from": "Tokyo(NRT)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE604",
+      "flight_time": "—"
+    },
     {
       "date": "01 Dec 2026",
       "from": "Seoul(ICN)",
