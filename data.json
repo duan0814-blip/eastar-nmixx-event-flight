@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 09:07:17",
+  "last_updated": "2026-12-01 10:07:19",
   "HL8717": [
     {
       "date": "30 Nov 2026",
@@ -6287,6 +6287,13 @@
   ],
   "HL8543": [
     {
+      "date": "01 Dec 2026",
+      "from": "Busan(PUS)",
+      "to": "Xiamen(XMN)",
+      "flight": "ZE975",
+      "flight_time": "—"
+    },
+    {
       "date": "30 Nov 2026",
       "from": "Phu Quoc(PQC)",
       "to": "Busan(PUS)",
@@ -8358,7 +8365,7 @@
       "from": "Seoul(ICN)",
       "to": "Tokyo(NRT)",
       "flight": "ZE601",
-      "flight_time": "—"
+      "flight_time": "1:59"
     },
     {
       "date": "30 Nov 2026",
