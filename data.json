@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 02:07:17",
+  "last_updated": "2026-12-02 03:07:18",
   "HL8717": [
     {
       "date": "01 Dec 2026",
@@ -4221,6 +4221,13 @@
   "HL8759": [
     {
       "date": "01 Dec 2026",
+      "from": "Da Nang(DAD)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE594",
+      "flight_time": "—"
+    },
+    {
+      "date": "01 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Da Nang(DAD)",
       "flight": "ZE593",
@@ -6356,6 +6363,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "01 Dec 2026",
+      "from": "Phu Quoc(PQC)",
+      "to": "Busan(PUS)",
+      "flight": "ZE982",
+      "flight_time": "—"
+    },
     {
       "date": "01 Dec 2026",
       "from": "Busan(PUS)",
