@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-01 15:07:16",
+  "last_updated": "2026-12-01 16:07:17",
   "HL8717": [
     {
       "date": "01 Dec 2026",
       "from": "Fukuoka(FUK)",
       "to": "Seoul(ICN)",
       "flight": "ZE648",
-      "flight_time": "—"
+      "flight_time": "1:04"
     },
     {
       "date": "01 Dec 2026",
@@ -4203,7 +4203,7 @@
       "from": "Seoul(ICN)",
       "to": "Osaka(KIX)",
       "flight": "ZE613",
-      "flight_time": "—"
+      "flight_time": "1:19"
     },
     {
       "date": "01 Dec 2026",
