@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 16:07:29",
+  "last_updated": "2026-12-02 16:44:36",
   "HL8717": [
     {
       "date": "02 Dec 2026",
@@ -2147,6 +2147,13 @@
   "HL8599": [
     {
       "date": "02 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Phu Quoc(PQC)",
+      "flight": "ZE581",
+      "flight_time": "—"
+    },
+    {
+      "date": "02 Dec 2026",
       "from": "Taipei(TPE)",
       "to": "Seoul(ICN)",
       "flight": "ZE882",
@@ -4254,6 +4261,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "02 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Bangkok(BKK)",
+      "flight": "ZE511",
+      "flight_time": "—"
+    },
     {
       "date": "02 Dec 2026",
       "from": "Sapporo(CTS)",
@@ -8528,6 +8542,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "02 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Chiang Mai(CNX)",
+      "flight": "ZE517",
+      "flight_time": "—"
+    },
     {
       "date": "02 Dec 2026",
       "from": "Tokyo(NRT)",
