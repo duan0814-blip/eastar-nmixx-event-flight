@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-03 03:07:19",
+  "last_updated": "2026-12-03 04:07:17",
   "HL8717": [
+    {
+      "date": "02 Dec 2026",
+      "from": "Da Nang(DAD)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE594",
+      "flight_time": "—"
+    },
     {
       "date": "02 Dec 2026",
       "from": "Seoul(ICN)",
@@ -6456,6 +6463,13 @@
   "HL8543": [
     {
       "date": "02 Dec 2026",
+      "from": "Taipei(TPE)",
+      "to": "Busan(PUS)",
+      "flight": "ZE988",
+      "flight_time": "—"
+    },
+    {
+      "date": "02 Dec 2026",
       "from": "Busan(PUS)",
       "to": "Taipei(TPE)",
       "flight": "ZE987",
@@ -8589,7 +8603,7 @@
       "from": "Chiang Mai(CNX)",
       "to": "Seoul(ICN)",
       "flight": "ZE518",
-      "flight_time": "—"
+      "flight_time": "4:20"
     },
     {
       "date": "02 Dec 2026",
