@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-03 16:07:18",
+  "last_updated": "2026-12-03 17:07:17",
   "HL8717": [
+    {
+      "date": "03 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Phu Quoc(PQC)",
+      "flight": "ZE581",
+      "flight_time": "—"
+    },
     {
       "date": "03 Dec 2026",
       "from": "Osaka(KIX)",
@@ -2182,6 +2189,13 @@
   "HL8599": [
     {
       "date": "03 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Chiang Mai(CNX)",
+      "flight": "ZE517",
+      "flight_time": "—"
+    },
+    {
+      "date": "03 Dec 2026",
       "from": "Sapporo(CTS)",
       "to": "Seoul(ICN)",
       "flight": "ZE626",
@@ -4317,6 +4331,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "03 Dec 2026",
+      "from": "Osaka(KIX)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE614",
+      "flight_time": "—"
+    },
     {
       "date": "03 Dec 2026",
       "from": "Seoul(ICN)",
@@ -6512,10 +6533,17 @@
   "HL8543": [
     {
       "date": "03 Dec 2026",
+      "from": "Seoul(GMP)",
+      "to": "Jeju(CJU)",
+      "flight": "ZE283",
+      "flight_time": "—"
+    },
+    {
+      "date": "03 Dec 2026",
       "from": "Jeju(CJU)",
       "to": "Seoul(GMP)",
       "flight": "ZE284",
-      "flight_time": "—"
+      "flight_time": "0:51"
     },
     {
       "date": "03 Dec 2026",
