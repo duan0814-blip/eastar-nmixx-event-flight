@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-03 08:07:17",
+  "last_updated": "2026-12-03 09:07:19",
   "HL8717": [
+    {
+      "date": "03 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Osaka(KIX)",
+      "flight": "ZE615",
+      "flight_time": "—"
+    },
     {
       "date": "02 Dec 2026",
       "from": "Da Nang(DAD)",
@@ -2166,6 +2173,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "03 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Sapporo(CTS)",
+      "flight": "ZE625",
+      "flight_time": "—"
+    },
     {
       "date": "02 Dec 2026",
       "from": "Phu Quoc(PQC)",
@@ -6469,6 +6483,13 @@
   ],
   "HL8543": [
     {
+      "date": "03 Dec 2026",
+      "from": "Seoul(GMP)",
+      "to": "Busan(PUS)",
+      "flight": "ZE988",
+      "flight_time": "—"
+    },
+    {
       "date": "02 Dec 2026",
       "from": "Taipei(TPE)",
       "to": "Busan(PUS)",
@@ -8610,7 +8631,7 @@
       "from": "Seoul(ICN)",
       "to": "Sapporo(CTS)",
       "flight": "ZE621",
-      "flight_time": "—"
+      "flight_time": "2:05"
     },
     {
       "date": "02 Dec 2026",
