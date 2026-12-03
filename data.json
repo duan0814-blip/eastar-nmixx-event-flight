@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-04 04:07:17",
+  "last_updated": "2026-12-04 05:07:17",
   "HL8717": [
     {
       "date": "03 Dec 2026",
       "from": "Phu Quoc(PQC)",
       "to": "Seoul(ICN)",
       "flight": "ZE582",
-      "flight_time": "—"
+      "flight_time": "4:41"
     },
     {
       "date": "03 Dec 2026",
@@ -2199,7 +2199,7 @@
       "from": "Chiang Mai(CNX)",
       "to": "Seoul(ICN)",
       "flight": "ZE518",
-      "flight_time": "—"
+      "flight_time": "4:16"
     },
     {
       "date": "03 Dec 2026",
@@ -6564,7 +6564,7 @@
       "from": "Xiamen(XMN)",
       "to": "Cheongju(CJJ)",
       "flight": "ZE828",
-      "flight_time": "—"
+      "flight_time": "2:40"
     },
     {
       "date": "03 Dec 2026",
