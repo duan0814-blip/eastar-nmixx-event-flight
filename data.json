@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-03 07:07:20",
+  "last_updated": "2026-12-03 08:07:17",
   "HL8717": [
     {
       "date": "02 Dec 2026",
       "from": "Da Nang(DAD)",
       "to": "Seoul(ICN)",
       "flight": "ZE594",
-      "flight_time": "—"
+      "flight_time": "3:45"
     },
     {
       "date": "02 Dec 2026",
@@ -4289,6 +4289,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "03 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Osaka(KIX)",
+      "flight": "ZE611",
+      "flight_time": "—"
+    },
     {
       "date": "02 Dec 2026",
       "from": "Bangkok(BKK)",
