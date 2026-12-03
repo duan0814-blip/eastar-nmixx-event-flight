@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 20:07:17",
+  "last_updated": "2026-12-03 21:07:18",
   "HL8717": [
     {
       "date": "03 Dec 2026",
@@ -4331,6 +4331,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "03 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Manado(MDC)",
+      "flight": "ZE535",
+      "flight_time": "—"
+    },
     {
       "date": "03 Dec 2026",
       "from": "Osaka(KIX)",
