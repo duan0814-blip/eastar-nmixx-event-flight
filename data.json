@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 21:07:20",
+  "last_updated": "2026-12-04 22:07:15",
   "HL8717": [
     {
       "date": "04 Dec 2026",
@@ -4399,7 +4399,7 @@
       "from": "Seoul(ICN)",
       "to": "Hong Kong(HKG)",
       "flight": "ZE861",
-      "flight_time": "—"
+      "flight_time": "3:35"
     },
     {
       "date": "04 Dec 2026",
@@ -6634,7 +6634,7 @@
       "from": "Jeju(CJU)",
       "to": "Cheongju(CJJ)",
       "flight": "ZE718",
-      "flight_time": "—"
+      "flight_time": "0:47"
     },
     {
       "date": "04 Dec 2026",
