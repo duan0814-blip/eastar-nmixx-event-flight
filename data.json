@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 03:07:15",
+  "last_updated": "2026-12-05 04:07:15",
   "HL8717": [
     {
       "date": "04 Dec 2026",
@@ -4406,7 +4406,7 @@
       "from": "Hong Kong(HKG)",
       "to": "Seoul(ICN)",
       "flight": "ZE862",
-      "flight_time": "—"
+      "flight_time": "3:02"
     },
     {
       "date": "04 Dec 2026",
@@ -6643,6 +6643,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "04 Dec 2026",
+      "from": "Shanghai(PVG)",
+      "to": "Cheongju(CJJ)",
+      "flight": "ZE822",
+      "flight_time": "—"
+    },
     {
       "date": "04 Dec 2026",
       "from": "Cheongju(CJJ)",
