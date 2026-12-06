@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-06 07:07:16",
+  "last_updated": "2026-12-06 08:07:16",
   "HL8717": [
     {
       "date": "05 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Yantai(YNT)",
       "flight": "ZE817",
-      "flight_time": "—"
+      "flight_time": "0:57"
     },
     {
       "date": "05 Dec 2026",
@@ -6774,7 +6774,7 @@
       "from": "Seoul(GMP)",
       "to": "Jeju(CJU)",
       "flight": "ZE201",
-      "flight_time": "—"
+      "flight_time": "0:58"
     },
     {
       "date": "05 Dec 2026",
