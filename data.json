@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 06:07:15",
+  "last_updated": "2026-12-07 07:07:17",
   "HL8717": [
     {
       "date": "06 Dec 2026",
@@ -6867,6 +6867,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "06 Dec 2026",
+      "from": "Jeju(CJU)",
+      "to": "Seoul(GMP)",
+      "flight": "ZE202",
+      "flight_time": "—"
+    },
     {
       "date": "06 Dec 2026",
       "from": "Taipei(TPE)",
