@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 00:07:14",
+  "last_updated": "2026-12-07 01:07:26",
   "HL8717": [
     {
       "date": "06 Dec 2026",
@@ -2306,6 +2306,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "06 Dec 2026",
+      "from": "Hong Kong(HKG)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE862",
+      "flight_time": "—"
+    },
     {
       "date": "06 Dec 2026",
       "from": "Seoul(ICN)",
