@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-07 17:07:17",
+  "last_updated": "2026-12-07 18:07:18",
   "HL8717": [
     {
       "date": "07 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Tokyo(NRT)",
       "flight": "ZE607",
-      "flight_time": "—"
+      "flight_time": "2:01"
     },
     {
       "date": "07 Dec 2026",
@@ -4597,6 +4597,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "07 Dec 2026",
+      "from": "Sapporo(CTS)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE624",
+      "flight_time": "—"
+    },
     {
       "date": "07 Dec 2026",
       "from": "Seoul(ICN)",
