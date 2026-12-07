@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 22:07:16",
+  "last_updated": "2026-12-07 22:59:57",
   "HL8717": [
     {
       "date": "07 Dec 2026",
@@ -4606,6 +4606,13 @@
   "HL8759": [
     {
       "date": "07 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Shanghai(PVG)",
+      "flight": "ZE871",
+      "flight_time": "—"
+    },
+    {
+      "date": "07 Dec 2026",
       "from": "Sapporo(CTS)",
       "to": "Seoul(ICN)",
       "flight": "ZE624",
@@ -6935,7 +6942,7 @@
       "from": "Busan(PUS)",
       "to": "Chiang Mai(CNX)",
       "flight": "ZE917",
-      "flight_time": "—"
+      "flight_time": "5:38"
     },
     {
       "date": "07 Dec 2026",
@@ -9331,7 +9338,7 @@
       "from": "Seoul(ICN)",
       "to": "Chiang Mai(CNX)",
       "flight": "ZE517",
-      "flight_time": "—"
+      "flight_time": "5:32"
     },
     {
       "date": "07 Dec 2026",
