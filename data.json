@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 04:07:19",
+  "last_updated": "2026-12-08 05:07:19",
   "HL8717": [
     {
       "date": "07 Dec 2026",
@@ -2339,7 +2339,7 @@
       "from": "Bangkok(BKK)",
       "to": "Seoul(ICN)",
       "flight": "ZE512",
-      "flight_time": "—"
+      "flight_time": "4:46"
     },
     {
       "date": "07 Dec 2026",
@@ -9359,7 +9359,7 @@
       "from": "Chiang Mai(CNX)",
       "to": "Seoul(ICN)",
       "flight": "ZE518",
-      "flight_time": "—"
+      "flight_time": "4:17"
     },
     {
       "date": "07 Dec 2026",
