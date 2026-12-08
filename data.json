@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 01:07:30",
+  "last_updated": "2026-12-09 02:07:25",
   "HL8717": [
     {
       "date": "08 Dec 2026",
@@ -2367,7 +2367,7 @@
       "from": "Seoul(ICN)",
       "to": "Nha Trang(CXR)",
       "flight": "ZE561",
-      "flight_time": "—"
+      "flight_time": "4:55"
     },
     {
       "date": "08 Dec 2026",
@@ -7042,6 +7042,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "08 Dec 2026",
+      "from": "Hong Kong(HKG)",
+      "to": "Busan(PUS)",
+      "flight": "ZE922",
+      "flight_time": "—"
+    },
     {
       "date": "08 Dec 2026",
       "from": "Busan(PUS)",
