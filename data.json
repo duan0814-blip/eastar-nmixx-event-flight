@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-08 08:07:16",
+  "last_updated": "2026-12-08 09:07:17",
   "HL8717": [
+    {
+      "date": "08 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Osaka(KIX)",
+      "flight": "ZE615",
+      "flight_time": "—"
+    },
     {
       "date": "07 Dec 2026",
       "from": "Tokyo(NRT)",
@@ -4623,7 +4630,7 @@
       "from": "Seoul(ICN)",
       "to": "Tokyo(NRT)",
       "flight": "ZE605",
-      "flight_time": "—"
+      "flight_time": "1:56"
     },
     {
       "date": "07 Dec 2026",
@@ -6970,7 +6977,7 @@
       "from": "Busan(PUS)",
       "to": "Osaka(KIX)",
       "flight": "ZE913",
-      "flight_time": "—"
+      "flight_time": "1:01"
     },
     {
       "date": "07 Dec 2026",
@@ -9375,6 +9382,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "08 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Sapporo(CTS)",
+      "flight": "ZE625",
+      "flight_time": "—"
+    },
     {
       "date": "07 Dec 2026",
       "from": "Chiang Mai(CNX)",
