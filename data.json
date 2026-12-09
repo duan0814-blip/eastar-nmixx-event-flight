@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-10 03:07:17",
+  "last_updated": "2026-12-10 04:07:17",
   "HL8717": [
     {
       "date": "09 Dec 2026",
       "from": "Shanghai(PVG)",
       "to": "Seoul(ICN)",
       "flight": "ZE872",
-      "flight_time": "—"
+      "flight_time": "1:26"
     },
     {
       "date": "09 Dec 2026",
@@ -7149,6 +7149,13 @@
   "HL8543": [
     {
       "date": "09 Dec 2026",
+      "from": "Taipei(TPE)",
+      "to": "Busan(PUS)",
+      "flight": "ZE988",
+      "flight_time": "—"
+    },
+    {
+      "date": "09 Dec 2026",
       "from": "Busan(PUS)",
       "to": "Taipei(TPE)",
       "flight": "ZE987",
@@ -9632,7 +9639,7 @@
       "from": "Chiang Mai(CNX)",
       "to": "Seoul(ICN)",
       "flight": "ZE518",
-      "flight_time": "—"
+      "flight_time": "4:13"
     },
     {
       "date": "09 Dec 2026",
