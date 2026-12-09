@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 09:07:17",
+  "last_updated": "2026-12-09 10:07:20",
   "HL8717": [
     {
       "date": "09 Dec 2026",
@@ -7075,7 +7075,7 @@
       "from": "Busan(PUS)",
       "to": "Fukuoka(FUK)",
       "flight": "ZE941",
-      "flight_time": "—"
+      "flight_time": "0:31"
     },
     {
       "date": "08 Dec 2026",
@@ -9527,7 +9527,7 @@
       "from": "Seoul(ICN)",
       "to": "Taipei(TPE)",
       "flight": "ZE881",
-      "flight_time": "—"
+      "flight_time": "2:19"
     },
     {
       "date": "08 Dec 2026",
