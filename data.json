@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-09 17:07:16",
+  "last_updated": "2026-12-09 18:07:17",
   "HL8717": [
+    {
+      "date": "09 Dec 2026",
+      "from": "Sapporo(CTS)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE624",
+      "flight_time": "—"
+    },
     {
       "date": "09 Dec 2026",
       "from": "Seoul(ICN)",
@@ -2388,7 +2395,7 @@
       "from": "Seoul(ICN)",
       "to": "Tokyo(NRT)",
       "flight": "ZE607",
-      "flight_time": "—"
+      "flight_time": "1:48"
     },
     {
       "date": "09 Dec 2026",
@@ -7112,6 +7119,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "09 Dec 2026",
+      "from": "Sapporo(CTS)",
+      "to": "Busan(PUS)",
+      "flight": "ZE952",
+      "flight_time": "—"
+    },
     {
       "date": "09 Dec 2026",
       "from": "Busan(PUS)",
