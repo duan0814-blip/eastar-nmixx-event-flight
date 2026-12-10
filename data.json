@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 14:43:36",
+  "last_updated": "2026-12-10 15:07:15",
   "HL8717": [
     {
       "date": "10 Dec 2026",
@@ -4793,6 +4793,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "10 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Kagoshima(KOJ)",
+      "flight": "ZE651",
+      "flight_time": "—"
+    },
     {
       "date": "10 Dec 2026",
       "from": "Sapporo(CTS)",
