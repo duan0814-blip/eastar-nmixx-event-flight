@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 07:07:20",
+  "last_updated": "2026-12-11 08:07:18",
   "HL8717": [
     {
       "date": "10 Dec 2026",
@@ -2469,6 +2469,13 @@
   "HL8599": [
     {
       "date": "10 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE645",
+      "flight_time": "—"
+    },
+    {
+      "date": "10 Dec 2026",
       "from": "Chiang Mai(CNX)",
       "to": "Seoul(ICN)",
       "flight": "ZE518",
@@ -4847,7 +4854,7 @@
       "from": "Nha Trang(CXR)",
       "to": "Seoul(ICN)",
       "flight": "ZE562",
-      "flight_time": "—"
+      "flight_time": "4:18"
     },
     {
       "date": "10 Dec 2026",
@@ -7285,7 +7292,7 @@
       "from": "Busan(PUS)",
       "to": "Seoul(GMP)",
       "flight": "ZE292",
-      "flight_time": "—"
+      "flight_time": "0:41"
     },
     {
       "date": "10 Dec 2026",
