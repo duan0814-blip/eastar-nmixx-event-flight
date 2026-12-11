@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 14:07:17",
+  "last_updated": "2026-12-11 15:07:17",
   "HL8717": [
     {
       "date": "11 Dec 2026",
@@ -2474,6 +2474,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "11 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Osaka(KIX)",
+      "flight": "ZE613",
+      "flight_time": "—"
+    },
     {
       "date": "11 Dec 2026",
       "from": "Fukuoka(FUK)",
@@ -7320,7 +7327,7 @@
       "from": "Kumamoto(KMJ)",
       "to": "Busan(PUS)",
       "flight": "ZE968",
-      "flight_time": "—"
+      "flight_time": "0:42"
     },
     {
       "date": "11 Dec 2026",
