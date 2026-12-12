@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 02:07:16",
+  "last_updated": "2026-12-13 03:07:16",
   "HL8717": [
     {
       "date": "12 Dec 2026",
@@ -4975,6 +4975,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "12 Dec 2026",
+      "from": "Shanghai(PVG)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE872",
+      "flight_time": "—"
+    },
     {
       "date": "12 Dec 2026",
       "from": "Seoul(ICN)",
