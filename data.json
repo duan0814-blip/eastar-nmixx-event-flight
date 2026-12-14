@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 09:07:16",
+  "last_updated": "2026-12-14 10:07:17",
   "HL8717": [
     {
       "date": "14 Dec 2026",
@@ -5064,7 +5064,7 @@
       "from": "Seoul(ICN)",
       "to": "Fukuoka(FUK)",
       "flight": "ZE645",
-      "flight_time": "—"
+      "flight_time": "1:19"
     },
     {
       "date": "13 Dec 2026",
@@ -7607,7 +7607,7 @@
       "from": "Seoul(GMP)",
       "to": "Jeju(CJU)",
       "flight": "ZE207",
-      "flight_time": "—"
+      "flight_time": "0:54"
     },
     {
       "date": "13 Dec 2026",
