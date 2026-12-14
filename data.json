@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-14 07:07:18",
+  "last_updated": "2026-12-14 08:07:18",
   "HL8717": [
     {
       "date": "13 Dec 2026",
       "from": "Da Nang(DAD)",
       "to": "Seoul(ICN)",
       "flight": "ZE594",
-      "flight_time": "—"
+      "flight_time": "3:49"
     },
     {
       "date": "13 Dec 2026",
@@ -5052,6 +5052,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "14 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE645",
+      "flight_time": "—"
+    },
     {
       "date": "13 Dec 2026",
       "from": "Sapporo(CTS)",
