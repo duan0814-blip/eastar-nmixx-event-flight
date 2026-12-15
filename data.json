@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-16 01:07:16",
+  "last_updated": "2026-12-16 02:07:18",
   "HL8717": [
+    {
+      "date": "15 Dec 2026",
+      "from": "Shanghai(PVG)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE872",
+      "flight_time": "—"
+    },
     {
       "date": "15 Dec 2026",
       "from": "Seoul(ICN)",
@@ -2649,6 +2656,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "15 Dec 2026",
+      "from": "Zhengzhou(CGO)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE854",
+      "flight_time": "—"
+    },
     {
       "date": "15 Dec 2026",
       "from": "Seoul(ICN)",
