@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-16 07:07:16",
+  "last_updated": "2026-12-16 08:07:18",
   "HL8717": [
+    {
+      "date": "16 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE645",
+      "flight_time": "—"
+    },
     {
       "date": "15 Dec 2026",
       "from": "Shanghai(PVG)",
@@ -5201,6 +5208,13 @@
   "HL8759": [
     {
       "date": "15 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Tokyo(NRT)",
+      "flight": "ZE601",
+      "flight_time": "—"
+    },
+    {
+      "date": "15 Dec 2026",
       "from": "Hong Kong(HKG)",
       "to": "Seoul(ICN)",
       "flight": "ZE862",
@@ -7810,7 +7824,7 @@
       "from": "Jeju(CJU)",
       "to": "Seoul(GMP)",
       "flight": "ZE202",
-      "flight_time": "—"
+      "flight_time": "0:52"
     },
     {
       "date": "15 Dec 2026",
