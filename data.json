@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-16 20:07:15",
+  "last_updated": "2026-12-16 21:07:21",
   "HL8717": [
     {
       "date": "16 Dec 2026",
       "from": "Sapporo(CTS)",
       "to": "Seoul(ICN)",
       "flight": "ZE624",
-      "flight_time": "—"
+      "flight_time": "3:01"
     },
     {
       "date": "16 Dec 2026",
@@ -2684,6 +2684,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "16 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Da Nang(DAD)",
+      "flight": "ZE593",
+      "flight_time": "—"
+    },
     {
       "date": "16 Dec 2026",
       "from": "Osaka(KIX)",
