@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 19:07:17",
+  "last_updated": "2026-12-17 20:07:16",
   "HL8717": [
     {
       "date": "17 Dec 2026",
@@ -5318,6 +5318,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "17 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Nha Trang(CXR)",
+      "flight": "ZE561",
+      "flight_time": "—"
+    },
     {
       "date": "17 Dec 2026",
       "from": "Sapporo(CTS)",
