@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-17 18:07:17",
+  "last_updated": "2026-12-17 19:07:17",
   "HL8717": [
     {
       "date": "17 Dec 2026",
       "from": "Kagoshima(KOJ)",
       "to": "Seoul(ICN)",
       "flight": "ZE652",
-      "flight_time": "—"
+      "flight_time": "1:17"
     },
     {
       "date": "17 Dec 2026",
@@ -2712,6 +2712,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "17 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Hong Kong(HKG)",
+      "flight": "ZE861",
+      "flight_time": "—"
+    },
     {
       "date": "17 Dec 2026",
       "from": "Xiamen(XMN)",
