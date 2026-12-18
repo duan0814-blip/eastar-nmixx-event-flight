@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-18 09:07:27",
+  "last_updated": "2026-12-18 10:07:27",
   "HL8717": [
+    {
+      "date": "18 Dec 2026",
+      "from": "Tokyo(NRT)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE610",
+      "flight_time": "—"
+    },
     {
       "date": "17 Dec 2026",
       "from": "Seoul(ICN)",
@@ -8034,7 +8041,7 @@
       "from": "Busan(PUS)",
       "to": "Okinawa(OKA)",
       "flight": "ZE963",
-      "flight_time": "—"
+      "flight_time": "1:39"
     },
     {
       "date": "17 Dec 2026",
@@ -10850,7 +10857,7 @@
       "from": "Seoul(ICN)",
       "to": "Osaka(KIX)",
       "flight": "ZE611",
-      "flight_time": "—"
+      "flight_time": "1:24"
     },
     {
       "date": "17 Dec 2026",
