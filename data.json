@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-18 20:07:24",
+  "last_updated": "2026-12-18 21:07:20",
   "HL8717": [
+    {
+      "date": "18 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Nha Trang(CXR)",
+      "flight": "ZE563",
+      "flight_time": "—"
+    },
     {
       "date": "18 Dec 2026",
       "from": "Okinawa(OKA)",
@@ -10922,6 +10929,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "18 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Da Nang(DAD)",
+      "flight": "ZE593",
+      "flight_time": "—"
+    },
     {
       "date": "18 Dec 2026",
       "from": "Osaka(KIX)",
