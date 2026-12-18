@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 13:07:19",
+  "last_updated": "2026-12-18 14:07:21",
   "HL8717": [
     {
       "date": "18 Dec 2026",
@@ -2745,7 +2745,7 @@
       "from": "Sapporo(CTS)",
       "to": "Seoul(ICN)",
       "flight": "ZE622",
-      "flight_time": "—"
+      "flight_time": "3:10"
     },
     {
       "date": "17 Dec 2026",
@@ -5372,7 +5372,7 @@
       "from": "Osaka(KIX)",
       "to": "Seoul(ICN)",
       "flight": "ZE616",
-      "flight_time": "—"
+      "flight_time": "1:36"
     },
     {
       "date": "18 Dec 2026",
