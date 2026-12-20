@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 03:07:22",
+  "last_updated": "2026-12-21 03:55:20",
   "HL8717": [
     {
       "date": "20 Dec 2026",
@@ -5542,6 +5542,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "20 Dec 2026",
+      "from": "Da Nang(DAD)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE594",
+      "flight_time": "—"
+    },
     {
       "date": "20 Dec 2026",
       "from": "Seoul(ICN)",
@@ -11251,6 +11258,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "20 Dec 2026",
+      "from": "Nha Trang(CXR)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE564",
+      "flight_time": "—"
+    },
     {
       "date": "20 Dec 2026",
       "from": "Seoul(ICN)",
