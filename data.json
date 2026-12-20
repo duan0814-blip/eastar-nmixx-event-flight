@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 02:07:20",
+  "last_updated": "2026-12-21 03:07:22",
   "HL8717": [
     {
       "date": "20 Dec 2026",
@@ -2824,6 +2824,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "20 Dec 2026",
+      "from": "Nha Trang(CXR)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE562",
+      "flight_time": "—"
+    },
     {
       "date": "20 Dec 2026",
       "from": "Seoul(ICN)",
@@ -8311,6 +8318,13 @@
   "HL8543": [
     {
       "date": "20 Dec 2026",
+      "from": "Taipei(TPE)",
+      "to": "Busan(PUS)",
+      "flight": "ZE984",
+      "flight_time": "—"
+    },
+    {
+      "date": "20 Dec 2026",
       "from": "Busan(PUS)",
       "to": "Taipei(TPE)",
       "flight": "ZE983",
@@ -11242,7 +11256,7 @@
       "from": "Seoul(ICN)",
       "to": "Nha Trang(CXR)",
       "flight": "ZE563",
-      "flight_time": "—"
+      "flight_time": "5:02"
     },
     {
       "date": "20 Dec 2026",
