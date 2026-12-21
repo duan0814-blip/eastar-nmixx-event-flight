@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-22 05:07:23",
+  "last_updated": "2026-12-22 06:07:21",
   "HL8717": [
+    {
+      "date": "21 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Tokyo(NRT)",
+      "flight": "ZE609",
+      "flight_time": "—"
+    },
     {
       "date": "21 Dec 2026",
       "from": "Fukuoka(FUK)",
