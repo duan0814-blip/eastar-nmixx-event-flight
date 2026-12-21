@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 13:14:22",
+  "last_updated": "2026-12-21 14:07:19",
   "HL8717": [
     {
       "date": "21 Dec 2026",
@@ -5568,7 +5568,7 @@
       "from": "Osaka(KIX)",
       "to": "Seoul(ICN)",
       "flight": "ZE616",
-      "flight_time": "—"
+      "flight_time": "1:30"
     },
     {
       "date": "21 Dec 2026",
@@ -8358,6 +8358,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "21 Dec 2026",
+      "from": "Seoul(GMP)",
+      "to": "Jeju(CJU)",
+      "flight": "ZE213",
+      "flight_time": "—"
+    },
     {
       "date": "21 Dec 2026",
       "from": "Jeju(CJU)",
@@ -11314,6 +11321,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "21 Dec 2026",
+      "from": "Okinawa(OKA)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE632",
+      "flight_time": "—"
+    },
     {
       "date": "21 Dec 2026",
       "from": "Seoul(ICN)",
