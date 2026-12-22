@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 06:07:22",
+  "last_updated": "2026-12-23 07:07:27",
   "HL8717": [
     {
       "date": "22 Dec 2026",
@@ -8528,6 +8528,13 @@
   "HL8543": [
     {
       "date": "22 Dec 2026",
+      "from": "Jeju(CJU)",
+      "to": "Seoul(GMP)",
+      "flight": "ZE202",
+      "flight_time": "—"
+    },
+    {
+      "date": "22 Dec 2026",
       "from": "Taipei(TPE)",
       "to": "Jeju(CJU)",
       "flight": "ZE886",
@@ -11573,6 +11580,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "22 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Yantai(YNT)",
+      "flight": "ZE817",
+      "flight_time": "—"
+    },
     {
       "date": "22 Dec 2026",
       "from": "Tokyo(NRT)",
