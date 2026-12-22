@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 22:07:27",
+  "last_updated": "2026-12-23 00:07:40",
   "HL8717": [
     {
       "date": "22 Dec 2026",
@@ -5670,6 +5670,13 @@
   "HL8759": [
     {
       "date": "22 Dec 2026",
+      "from": "Phu Quoc(PQC)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE582",
+      "flight_time": "—"
+    },
+    {
+      "date": "22 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Phu Quoc(PQC)",
       "flight": "ZE581",
@@ -8503,7 +8510,7 @@
       "from": "Jeju(CJU)",
       "to": "Taipei(TPE)",
       "flight": "ZE885",
-      "flight_time": "—"
+      "flight_time": "1:42"
     },
     {
       "date": "22 Dec 2026",
