@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-23 03:07:12",
+  "last_updated": "2026-12-23 04:07:40",
   "HL8717": [
+    {
+      "date": "22 Dec 2026",
+      "from": "Nha Trang(CXR)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE564",
+      "flight_time": "—"
+    },
     {
       "date": "22 Dec 2026",
       "from": "Seoul(ICN)",
