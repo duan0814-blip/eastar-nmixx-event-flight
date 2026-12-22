@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 18:07:21",
+  "last_updated": "2026-12-22 19:07:25",
   "HL8717": [
     {
       "date": "22 Dec 2026",
@@ -2885,7 +2885,7 @@
       "from": "Kagoshima(KOJ)",
       "to": "Seoul(ICN)",
       "flight": "ZE652",
-      "flight_time": "—"
+      "flight_time": "1:26"
     },
     {
       "date": "22 Dec 2026",
@@ -8489,7 +8489,7 @@
       "from": "Jeju(CJU)",
       "to": "Seoul(GMP)",
       "flight": "ZE220",
-      "flight_time": "—"
+      "flight_time": "0:53"
     },
     {
       "date": "22 Dec 2026",
