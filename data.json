@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 23:07:23",
+  "last_updated": "2026-12-24 00:07:21",
   "HL8717": [
     {
       "date": "23 Dec 2026",
@@ -8603,6 +8603,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "23 Dec 2026",
+      "from": "Chiang Mai(CNX)",
+      "to": "Busan(PUS)",
+      "flight": "ZE918",
+      "flight_time": "—"
+    },
     {
       "date": "23 Dec 2026",
       "from": "Busan(PUS)",
