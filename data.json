@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-23 18:07:41",
+  "last_updated": "2026-12-23 19:07:23",
   "HL8717": [
+    {
+      "date": "23 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Manado(MDC)",
+      "flight": "ZE535",
+      "flight_time": "—"
+    },
     {
       "date": "23 Dec 2026",
       "from": "Okinawa(OKA)",
@@ -11669,7 +11676,7 @@
       "from": "Seoul(ICN)",
       "to": "Fukuoka(FUK)",
       "flight": "ZE649",
-      "flight_time": "—"
+      "flight_time": "1:02"
     },
     {
       "date": "23 Dec 2026",
