@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 20:07:20",
+  "last_updated": "2026-12-24 21:07:22",
   "HL8717": [
     {
       "date": "24 Dec 2026",
@@ -5789,6 +5789,13 @@
   "HL8759": [
     {
       "date": "24 Dec 2026",
+      "from": "Busan(PUS)",
+      "to": "Hong Kong(HKG)",
+      "flight": "ZE921",
+      "flight_time": "—"
+    },
+    {
+      "date": "24 Dec 2026",
       "from": "Fukuoka(FUK)",
       "to": "Seoul(ICN)",
       "flight": "ZE648",
@@ -8685,7 +8692,7 @@
       "from": "Jeju(CJU)",
       "to": "Cheongju(CJJ)",
       "flight": "ZE718",
-      "flight_time": "—"
+      "flight_time": "0:48"
     },
     {
       "date": "24 Dec 2026",
@@ -11818,6 +11825,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "24 Dec 2026",
+      "from": "Fukuoka(FUK)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE650",
+      "flight_time": "—"
+    },
     {
       "date": "24 Dec 2026",
       "from": "Seoul(ICN)",
