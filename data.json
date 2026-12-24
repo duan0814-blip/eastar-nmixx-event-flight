@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-24 07:07:27",
+  "last_updated": "2026-12-24 08:07:44",
   "HL8717": [
     {
       "date": "23 Dec 2026",
       "from": "Manado(MDC)",
       "to": "Seoul(ICN)",
       "flight": "ZE536",
-      "flight_time": "—"
+      "flight_time": "5:21"
     },
     {
       "date": "23 Dec 2026",
@@ -2922,6 +2922,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "23 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE645",
+      "flight_time": "—"
+    },
     {
       "date": "23 Dec 2026",
       "from": "Tokyo(NRT)",
@@ -8622,7 +8629,7 @@
       "from": "Busan(PUS)",
       "to": "Seoul(GMP)",
       "flight": "ZE292",
-      "flight_time": "—"
+      "flight_time": "0:38"
     },
     {
       "date": "23 Dec 2026",
@@ -11718,7 +11725,7 @@
       "from": "Seoul(ICN)",
       "to": "Yantai(YNT)",
       "flight": "ZE817",
-      "flight_time": "—"
+      "flight_time": "1:01"
     },
     {
       "date": "23 Dec 2026",
