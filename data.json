@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 09:07:23",
+  "last_updated": "2026-12-24 10:07:22",
   "HL8717": [
     {
       "date": "24 Dec 2026",
@@ -5757,7 +5757,7 @@
       "from": "Nha Trang(CXR)",
       "to": "Seoul(ICN)",
       "flight": "ZE564",
-      "flight_time": "—"
+      "flight_time": "4:28"
     },
     {
       "date": "23 Dec 2026",
@@ -8631,6 +8631,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "24 Dec 2026",
+      "from": "Seoul(GMP)",
+      "to": "Jeju(CJU)",
+      "flight": "ZE207",
+      "flight_time": "—"
+    },
     {
       "date": "23 Dec 2026",
       "from": "Busan(PUS)",
@@ -11732,7 +11739,7 @@
       "from": "Yantai(YNT)",
       "to": "Seoul(ICN)",
       "flight": "ZE818",
-      "flight_time": "—"
+      "flight_time": "0:52"
     },
     {
       "date": "23 Dec 2026",
