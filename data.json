@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-24 16:07:27",
+  "last_updated": "2026-12-24 17:07:36",
   "HL8717": [
+    {
+      "date": "24 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Phu Quoc(PQC)",
+      "flight": "ZE581",
+      "flight_time": "—"
+    },
     {
       "date": "24 Dec 2026",
       "from": "Sapporo(CTS)",
@@ -8671,7 +8678,7 @@
       "from": "Jeju(CJU)",
       "to": "Seoul(GMP)",
       "flight": "ZE214",
-      "flight_time": "—"
+      "flight_time": "0:48"
     },
     {
       "date": "24 Dec 2026",
@@ -11795,7 +11802,7 @@
       "from": "Okinawa(OKA)",
       "to": "Seoul(ICN)",
       "flight": "ZE632",
-      "flight_time": "—"
+      "flight_time": "2:07"
     },
     {
       "date": "24 Dec 2026",
