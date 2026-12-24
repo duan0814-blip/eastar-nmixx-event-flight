@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-24 11:07:19",
+  "last_updated": "2026-12-24 12:07:20",
   "HL8717": [
     {
       "date": "24 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Sapporo(CTS)",
       "flight": "ZE625",
-      "flight_time": "—"
+      "flight_time": "2:10"
     },
     {
       "date": "23 Dec 2026",
@@ -2934,7 +2934,7 @@
       "from": "Fukuoka(FUK)",
       "to": "Seoul(ICN)",
       "flight": "ZE646",
-      "flight_time": "—"
+      "flight_time": "1:03"
     },
     {
       "date": "23 Dec 2026",
@@ -5759,6 +5759,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "24 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE647",
+      "flight_time": "—"
+    },
     {
       "date": "23 Dec 2026",
       "from": "Nha Trang(CXR)",
@@ -8644,6 +8651,13 @@
       "to": "Jeju(CJU)",
       "flight": "ZE207",
       "flight_time": "0:57"
+    },
+    {
+      "date": "24 Dec 2026",
+      "from": "Jeju(CJU)",
+      "to": "Seoul(GMP)",
+      "flight": "ZE272",
+      "flight_time": "—"
     },
     {
       "date": "23 Dec 2026",
@@ -11741,6 +11755,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "24 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Okinawa(OKA)",
+      "flight": "ZE631",
+      "flight_time": "—"
+    },
     {
       "date": "24 Dec 2026",
       "from": "Yantai(YNT)",
