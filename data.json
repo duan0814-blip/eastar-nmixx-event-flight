@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 13:07:23",
+  "last_updated": "2026-12-25 14:07:19",
   "HL8717": [
     {
       "date": "25 Dec 2026",
@@ -5829,6 +5829,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "25 Dec 2026",
+      "from": "Okinawa(OKA)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE632",
+      "flight_time": "—"
+    },
     {
       "date": "25 Dec 2026",
       "from": "Seoul(ICN)",
@@ -11928,7 +11935,7 @@
       "from": "Tokyo(NRT)",
       "to": "Seoul(ICN)",
       "flight": "ZE602",
-      "flight_time": "—"
+      "flight_time": "2:37"
     },
     {
       "date": "24 Dec 2026",
