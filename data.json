@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 06:07:24",
+  "last_updated": "2026-12-26 06:43:15",
   "HL8717": [
     {
       "date": "25 Dec 2026",
@@ -5878,6 +5878,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "25 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Tokyo(NRT)",
+      "flight": "ZE605",
+      "flight_time": "—"
+    },
     {
       "date": "25 Dec 2026",
       "from": "Shanghai(PVG)",
@@ -12042,6 +12049,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "25 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Yantai(YNT)",
+      "flight": "ZE817",
+      "flight_time": "—"
+    },
     {
       "date": "25 Dec 2026",
       "from": "Phu Quoc(PQC)",
