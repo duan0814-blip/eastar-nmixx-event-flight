@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 19:07:20",
+  "last_updated": "2026-12-26 20:07:37",
   "HL8717": [
     {
       "date": "26 Dec 2026",
@@ -5932,7 +5932,7 @@
       "from": "Okinawa(OKA)",
       "to": "Seoul(ICN)",
       "flight": "ZE634",
-      "flight_time": "—"
+      "flight_time": "1:54"
     },
     {
       "date": "26 Dec 2026",
@@ -8904,6 +8904,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Jeju(CJU)",
+      "to": "Seoul(GMP)",
+      "flight": "ZE222",
+      "flight_time": "—"
+    },
     {
       "date": "26 Dec 2026",
       "from": "Seoul(GMP)",
