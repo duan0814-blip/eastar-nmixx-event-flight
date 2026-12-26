@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-26 08:07:30",
+  "last_updated": "2026-12-26 09:07:21",
   "HL8717": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Osaka(KIX)",
+      "flight": "ZE611",
+      "flight_time": "—"
+    },
     {
       "date": "25 Dec 2026",
       "from": "Chiang Mai(CNX)",
@@ -2993,6 +3000,13 @@
   ],
   "HL8599": [
     {
+      "date": "26 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Sapporo(CTS)",
+      "flight": "ZE625",
+      "flight_time": "—"
+    },
+    {
       "date": "25 Dec 2026",
       "from": "Da Nang(DAD)",
       "to": "Seoul(ICN)",
@@ -5883,7 +5897,7 @@
       "from": "Seoul(ICN)",
       "to": "Tokyo(NRT)",
       "flight": "ZE605",
-      "flight_time": "—"
+      "flight_time": "1:50"
     },
     {
       "date": "25 Dec 2026",
@@ -12056,6 +12070,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Yantai(YNT)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE818",
+      "flight_time": "—"
+    },
     {
       "date": "25 Dec 2026",
       "from": "Seoul(ICN)",
