@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-27 03:07:23",
+  "last_updated": "2026-12-27 04:07:24",
   "HL8717": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Manado(MDC)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE536",
+      "flight_time": "—"
+    },
     {
       "date": "26 Dec 2026",
       "from": "Seoul(ICN)",
@@ -5941,6 +5948,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Da Nang(DAD)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE594",
+      "flight_time": "—"
+    },
     {
       "date": "26 Dec 2026",
       "from": "Seoul(ICN)",
@@ -12180,7 +12194,7 @@
       "from": "Hong Kong(HKG)",
       "to": "Seoul(ICN)",
       "flight": "ZE862",
-      "flight_time": "—"
+      "flight_time": "2:50"
     },
     {
       "date": "26 Dec 2026",
