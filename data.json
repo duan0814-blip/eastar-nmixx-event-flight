@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 11:07:39",
+  "last_updated": "2026-12-26 12:07:20",
   "HL8717": [
     {
       "date": "26 Dec 2026",
@@ -3011,7 +3011,7 @@
       "from": "Seoul(ICN)",
       "to": "Sapporo(CTS)",
       "flight": "ZE625",
-      "flight_time": "—"
+      "flight_time": "2:37"
     },
     {
       "date": "25 Dec 2026",
@@ -12091,6 +12091,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Okinawa(OKA)",
+      "flight": "ZE631",
+      "flight_time": "—"
+    },
     {
       "date": "26 Dec 2026",
       "from": "Yantai(YNT)",
