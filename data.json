@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 00:12:52",
+  "last_updated": "2026-12-27 01:07:21",
   "HL8717": [
     {
       "date": "26 Dec 2026",
@@ -3027,6 +3027,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Phu Quoc(PQC)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE582",
+      "flight_time": "—"
+    },
     {
       "date": "26 Dec 2026",
       "from": "Seoul(ICN)",
@@ -12168,6 +12175,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "26 Dec 2026",
+      "from": "Hong Kong(HKG)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE862",
+      "flight_time": "—"
+    },
     {
       "date": "26 Dec 2026",
       "from": "Seoul(ICN)",
