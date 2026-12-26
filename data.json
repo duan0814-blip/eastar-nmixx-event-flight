@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-26 09:07:21",
+  "last_updated": "2026-12-26 10:07:23",
   "HL8717": [
     {
       "date": "26 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Osaka(KIX)",
       "flight": "ZE611",
-      "flight_time": "—"
+      "flight_time": "1:26"
     },
     {
       "date": "25 Dec 2026",
@@ -8853,7 +8853,7 @@
       "from": "Jeju(CJU)",
       "to": "Seoul(GMP)",
       "flight": "ZE252",
-      "flight_time": "—"
+      "flight_time": "0:49"
     },
     {
       "date": "25 Dec 2026",
@@ -12075,7 +12075,7 @@
       "from": "Yantai(YNT)",
       "to": "Seoul(ICN)",
       "flight": "ZE818",
-      "flight_time": "—"
+      "flight_time": "0:52"
     },
     {
       "date": "25 Dec 2026",
