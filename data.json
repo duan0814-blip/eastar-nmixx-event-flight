@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 11:07:20",
+  "last_updated": "2026-12-27 12:07:21",
   "HL8717": [
     {
       "date": "27 Dec 2026",
@@ -3042,6 +3042,13 @@
   ],
   "HL8599": [
     {
+      "date": "27 Dec 2026",
+      "from": "Taipei(TPE)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE882",
+      "flight_time": "—"
+    },
+    {
       "date": "26 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Taipei(TPE)",
@@ -5967,7 +5974,7 @@
       "from": "Seoul(ICN)",
       "to": "Sapporo(CTS)",
       "flight": "ZE625",
-      "flight_time": "—"
+      "flight_time": "2:12"
     },
     {
       "date": "26 Dec 2026",
@@ -8965,7 +8972,7 @@
       "from": "Seoul(GMP)",
       "to": "Jeju(CJU)",
       "flight": "ZE273",
-      "flight_time": "—"
+      "flight_time": "1:00"
     },
     {
       "date": "27 Dec 2026",
@@ -12236,7 +12243,7 @@
       "from": "Fukuoka(FUK)",
       "to": "Seoul(ICN)",
       "flight": "ZE646",
-      "flight_time": "—"
+      "flight_time": "1:11"
     },
     {
       "date": "26 Dec 2026",
