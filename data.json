@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 08:07:22",
+  "last_updated": "2026-12-28 09:07:23",
   "HL8717": [
     {
       "date": "27 Dec 2026",
@@ -6033,7 +6033,7 @@
   ],
   "HL8759": [
     {
-      "date": "27 Dec 2026",
+      "date": "28 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Sapporo(CTS)",
       "flight": "ZE621",
@@ -6066,6 +6066,13 @@
       "to": "Sapporo(CTS)",
       "flight": "ZE625",
       "flight_time": "2:12"
+    },
+    {
+      "date": "27 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Sapporo(CTS)",
+      "flight": "ZE621",
+      "flight_time": "—"
     },
     {
       "date": "26 Dec 2026",
@@ -9058,6 +9065,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "28 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Yantai(YNT)",
+      "flight": "ZE817",
+      "flight_time": "—"
+    },
     {
       "date": "27 Dec 2026",
       "from": "Shanghai(PVG)",
