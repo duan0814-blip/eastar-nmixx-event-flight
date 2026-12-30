@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30 08:07:27",
+  "last_updated": "2026-12-30 09:07:42",
   "HL8717": [
     {
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Tokyo(NRT)",
       "flight": "ZE601",
@@ -35,6 +35,13 @@
       "to": "Sapporo(CTS)",
       "flight": "ZE627",
       "flight_time": "2:09"
+    },
+    {
+      "date": "29 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Tokyo(NRT)",
+      "flight": "ZE601",
+      "flight_time": "—"
     },
     {
       "date": "28 Dec 2026",
@@ -3144,7 +3151,7 @@
       "from": "Manado(MDC)",
       "to": "Seoul(ICN)",
       "flight": "ZE536",
-      "flight_time": "—"
+      "flight_time": "5:30"
     },
     {
       "date": "29 Dec 2026",
@@ -6165,6 +6172,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "30 Dec 2026",
+      "from": "Jeju(CJU)",
+      "to": "Seoul(GMP)",
+      "flight": "ZE272",
+      "flight_time": "—"
+    },
     {
       "date": "29 Dec 2026",
       "from": "Seoul(GMP)",
@@ -9273,7 +9287,7 @@
       "from": "Nha Trang(CXR)",
       "to": "Seoul(ICN)",
       "flight": "ZE564",
-      "flight_time": "—"
+      "flight_time": "4:36"
     },
     {
       "date": "29 Dec 2026",
