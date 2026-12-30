@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-30 20:07:21",
+  "last_updated": "2026-12-30 21:07:43",
   "HL8717": [
+    {
+      "date": "30 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Da Nang(DAD)",
+      "flight": "ZE593",
+      "flight_time": "—"
+    },
     {
       "date": "30 Dec 2026",
       "from": "Kagoshima(KOJ)",
@@ -6219,7 +6226,7 @@
       "from": "Seoul(GMP)",
       "to": "Jeju(CJU)",
       "flight": "ZE225",
-      "flight_time": "—"
+      "flight_time": "1:00"
     },
     {
       "date": "30 Dec 2026",
@@ -12789,7 +12796,7 @@
       "from": "Okinawa(OKA)",
       "to": "Seoul(ICN)",
       "flight": "ZE634",
-      "flight_time": "—"
+      "flight_time": "2:03"
     },
     {
       "date": "30 Dec 2026",
