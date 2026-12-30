@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-30 14:07:21",
+  "last_updated": "2026-12-30 15:07:22",
   "HL8717": [
+    {
+      "date": "30 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Kagoshima(KOJ)",
+      "flight": "ZE651",
+      "flight_time": "—"
+    },
     {
       "date": "30 Dec 2026",
       "from": "Tokyo(NRT)",
@@ -3155,6 +3162,13 @@
   "HL8599": [
     {
       "date": "30 Dec 2026",
+      "from": "Xiamen(XMN)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE892",
+      "flight_time": "—"
+    },
+    {
+      "date": "30 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Xiamen(XMN)",
       "flight": "ZE891",
@@ -6186,6 +6200,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "30 Dec 2026",
+      "from": "Seoul(GMP)",
+      "to": "Jeju(CJU)",
+      "flight": "ZE217",
+      "flight_time": "—"
+    },
     {
       "date": "30 Dec 2026",
       "from": "Jeju(CJU)",
@@ -9315,7 +9336,7 @@
       "from": "Osaka(KIX)",
       "to": "Seoul(ICN)",
       "flight": "ZE616",
-      "flight_time": "—"
+      "flight_time": "1:37"
     },
     {
       "date": "30 Dec 2026",
@@ -12728,6 +12749,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "30 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Okinawa(OKA)",
+      "flight": "ZE633",
+      "flight_time": "—"
+    },
     {
       "date": "30 Dec 2026",
       "from": "Taipei(TPE)",
