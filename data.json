@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-30 07:07:28",
+  "last_updated": "2026-12-30 08:07:27",
   "HL8717": [
+    {
+      "date": "29 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Tokyo(NRT)",
+      "flight": "ZE601",
+      "flight_time": "—"
+    },
     {
       "date": "29 Dec 2026",
       "from": "Phu Quoc(PQC)",
@@ -6163,7 +6170,7 @@
       "from": "Seoul(GMP)",
       "to": "Jeju(CJU)",
       "flight": "ZE271",
-      "flight_time": "—"
+      "flight_time": "0:48"
     },
     {
       "date": "29 Dec 2026",
