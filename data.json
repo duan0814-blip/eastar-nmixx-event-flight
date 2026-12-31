@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-31 16:07:28",
+  "last_updated": "2026-12-31 17:07:19",
   "HL8717": [
     {
       "date": "31 Dec 2026",
       "from": "Xiamen(XMN)",
       "to": "Seoul(ICN)",
       "flight": "ZE892",
-      "flight_time": "—"
+      "flight_time": "2:24"
     },
     {
       "date": "31 Dec 2026",
@@ -6275,7 +6275,7 @@
       "from": "Seoul(GMP)",
       "to": "Jeju(CJU)",
       "flight": "ZE217",
-      "flight_time": "—"
+      "flight_time": "1:01"
     },
     {
       "date": "31 Dec 2026",
@@ -9483,7 +9483,7 @@
       "from": "Seoul(ICN)",
       "to": "Kagoshima(KOJ)",
       "flight": "ZE651",
-      "flight_time": "—"
+      "flight_time": "1:09"
     },
     {
       "date": "31 Dec 2026",
@@ -12936,7 +12936,7 @@
       "from": "Okinawa(OKA)",
       "to": "Seoul(ICN)",
       "flight": "ZE632",
-      "flight_time": "—"
+      "flight_time": "1:55"
     },
     {
       "date": "31 Dec 2026",
