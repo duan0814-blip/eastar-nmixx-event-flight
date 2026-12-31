@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-31 09:07:16",
+  "last_updated": "2026-12-31 10:07:25",
   "HL8717": [
+    {
+      "date": "31 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Xiamen(XMN)",
+      "flight": "ZE891",
+      "flight_time": "—"
+    },
     {
       "date": "30 Dec 2026",
       "from": "Da Nang(DAD)",
@@ -6243,7 +6250,7 @@
   ],
   "HL8759": [
     {
-      "date": "30 Dec 2026",
+      "date": "31 Dec 2026",
       "from": "Jeju(CJU)",
       "to": "Cheongju(CJJ)",
       "flight": "ZE712",
@@ -6318,6 +6325,13 @@
       "to": "Seoul(GMP)",
       "flight": "ZE272",
       "flight_time": "0:57"
+    },
+    {
+      "date": "30 Dec 2026",
+      "from": "Jeju(CJU)",
+      "to": "Cheongju(CJJ)",
+      "flight": "ZE712",
+      "flight_time": "—"
     },
     {
       "date": "29 Dec 2026",
