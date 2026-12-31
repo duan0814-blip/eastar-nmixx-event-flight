@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 01:07:16",
+  "last_updated": "2027-01-01 02:07:21",
   "HL8717": [
     {
       "date": "31 Dec 2026",
@@ -6296,7 +6296,7 @@
       "from": "Cheongju(CJJ)",
       "to": "Taipei(TPE)",
       "flight": "ZE781",
-      "flight_time": "—"
+      "flight_time": "2:25"
     },
     {
       "date": "31 Dec 2026",
@@ -9532,7 +9532,7 @@
       "from": "Seoul(ICN)",
       "to": "Nha Trang(CXR)",
       "flight": "ZE561",
-      "flight_time": "—"
+      "flight_time": "4:52"
     },
     {
       "date": "31 Dec 2026",
@@ -12994,6 +12994,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "31 Dec 2026",
+      "from": "Manado(MDC)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE536",
+      "flight_time": "—"
+    },
     {
       "date": "31 Dec 2026",
       "from": "Seoul(ICN)",
