@@ -1,12 +1,12 @@
 {
-  "last_updated": "2027-01-01 03:07:23",
+  "last_updated": "2027-01-01 04:07:17",
   "HL8717": [
     {
       "date": "31 Dec 2026",
       "from": "Hong Kong(HKG)",
       "to": "Seoul(ICN)",
       "flight": "ZE862",
-      "flight_time": "—"
+      "flight_time": "2:58"
     },
     {
       "date": "31 Dec 2026",
@@ -9534,6 +9534,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "31 Dec 2026",
+      "from": "Nha Trang(CXR)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE562",
+      "flight_time": "—"
+    },
     {
       "date": "31 Dec 2026",
       "from": "Seoul(ICN)",
