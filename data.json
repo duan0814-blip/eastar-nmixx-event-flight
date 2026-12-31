@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 10:07:25",
+  "last_updated": "2026-12-31 11:07:24",
   "HL8717": [
     {
       "date": "31 Dec 2026",
@@ -3189,6 +3189,13 @@
   ],
   "HL8599": [
     {
+      "date": "31 Dec 2026",
+      "from": "Fukuoka(FUK)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE646",
+      "flight_time": "—"
+    },
+    {
       "date": "30 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Fukuoka(FUK)",
@@ -6254,7 +6261,7 @@
       "from": "Jeju(CJU)",
       "to": "Cheongju(CJJ)",
       "flight": "ZE712",
-      "flight_time": "—"
+      "flight_time": "0:55"
     },
     {
       "date": "30 Dec 2026",
@@ -9437,6 +9444,13 @@
   ],
   "HL8543": [
     {
+      "date": "31 Dec 2026",
+      "from": "Sapporo(CTS)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE622",
+      "flight_time": "—"
+    },
+    {
       "date": "30 Dec 2026",
       "from": "Seoul(ICN)",
       "to": "Sapporo(CTS)",
@@ -9767,17 +9781,17 @@
     },
     {
       "date": "24 Dec 2026",
-      "from": "Seoul(GMP)",
-      "to": "Jeju(CJU)",
-      "flight": "ZE207",
-      "flight_time": "0:57"
-    },
-    {
-      "date": "24 Dec 2026",
       "from": "Jeju(CJU)",
       "to": "Seoul(GMP)",
       "flight": "ZE272",
       "flight_time": "0:46"
+    },
+    {
+      "date": "24 Dec 2026",
+      "from": "Seoul(GMP)",
+      "to": "Jeju(CJU)",
+      "flight": "ZE207",
+      "flight_time": "0:57"
     },
     {
       "date": "23 Dec 2026",
@@ -12875,6 +12889,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "31 Dec 2026",
+      "from": "Seoul(ICN)",
+      "to": "Okinawa(OKA)",
+      "flight": "ZE631",
+      "flight_time": "—"
+    },
     {
       "date": "30 Dec 2026",
       "from": "Nha Trang(CXR)",
