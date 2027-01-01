@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 20:31:36",
+  "last_updated": "2027-01-01 21:07:16",
   "HL8717": [
     {
       "date": "01 Jan 2027",
@@ -6347,6 +6347,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "01 Jan 2027",
+      "from": "Jeju(CJU)",
+      "to": "Seoul(GMP)",
+      "flight": "ZE226",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Seoul(GMP)",
