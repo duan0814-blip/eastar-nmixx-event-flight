@@ -1,6 +1,13 @@
 {
-  "last_updated": "2027-01-01 14:07:23",
+  "last_updated": "2027-01-01 15:07:36",
   "HL8717": [
+    {
+      "date": "01 Jan 2027",
+      "from": "Fukuoka(FUK)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE648",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Seoul(ICN)",
@@ -3232,6 +3239,13 @@
   "HL8599": [
     {
       "date": "01 Jan 2027",
+      "from": "Seoul(ICN)",
+      "to": "Okinawa(OKA)",
+      "flight": "ZE633",
+      "flight_time": "—"
+    },
+    {
+      "date": "01 Jan 2027",
       "from": "Tokyo(NRT)",
       "to": "Seoul(ICN)",
       "flight": "ZE610",
@@ -6326,6 +6340,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "01 Jan 2027",
+      "from": "Seoul(GMP)",
+      "to": "Jeju(CJU)",
+      "flight": "ZE285",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Jeju(CJU)",
