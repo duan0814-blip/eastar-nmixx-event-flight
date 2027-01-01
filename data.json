@@ -1,6 +1,13 @@
 {
-  "last_updated": "2027-01-02 02:07:19",
+  "last_updated": "2027-01-02 03:07:16",
   "HL8717": [
+    {
+      "date": "01 Jan 2027",
+      "from": "Taipei(TPE)",
+      "to": "Busan(PUS)",
+      "flight": "ZE988",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Busan(PUS)",
