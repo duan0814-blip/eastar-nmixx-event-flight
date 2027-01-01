@@ -1,6 +1,13 @@
 {
-  "last_updated": "2027-01-01 11:42:04",
+  "last_updated": "2027-01-01 12:07:17",
   "HL8717": [
+    {
+      "date": "01 Jan 2027",
+      "from": "Seoul(ICN)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE647",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Yantai(YNT)",
