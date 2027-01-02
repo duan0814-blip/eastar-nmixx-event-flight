@@ -1,6 +1,13 @@
 {
-  "last_updated": "2027-01-02 18:07:36",
+  "last_updated": "2027-01-02 19:07:22",
   "HL8717": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Tokyo(NRT)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE608",
+      "flight_time": "—"
+    },
     {
       "date": "02 Jan 2027",
       "from": "Seoul(ICN)",
@@ -3274,6 +3281,13 @@
   "HL8599": [
     {
       "date": "02 Jan 2027",
+      "from": "Seoul(ICN)",
+      "to": "Hong Kong(HKG)",
+      "flight": "ZE861",
+      "flight_time": "—"
+    },
+    {
+      "date": "02 Jan 2027",
       "from": "Xiamen(XMN)",
       "to": "Seoul(ICN)",
       "flight": "ZE892",
@@ -6415,7 +6429,7 @@
       "from": "Jeju(CJU)",
       "to": "Seoul(GMP)",
       "flight": "ZE220",
-      "flight_time": "—"
+      "flight_time": "0:52"
     },
     {
       "date": "02 Jan 2027",
@@ -9737,6 +9751,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Seoul(ICN)",
+      "to": "Chiang Mai(CNX)",
+      "flight": "ZE517",
+      "flight_time": "—"
+    },
     {
       "date": "02 Jan 2027",
       "from": "Okinawa(OKA)",
@@ -13267,6 +13288,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Okinawa(OKA)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE634",
+      "flight_time": "—"
+    },
     {
       "date": "02 Jan 2027",
       "from": "Seoul(ICN)",
