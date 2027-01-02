@@ -1,12 +1,12 @@
 {
-  "last_updated": "2027-01-02 09:07:38",
+  "last_updated": "2027-01-02 09:54:24",
   "HL8717": [
     {
       "date": "02 Jan 2027",
       "from": "Busan(PUS)",
       "to": "Fukuoka(FUK)",
       "flight": "ZE941",
-      "flight_time": "—"
+      "flight_time": "0:45"
     },
     {
       "date": "01 Jan 2027",
@@ -3258,6 +3258,13 @@
     }
   ],
   "HL8599": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Seoul(ICN)",
+      "to": "Xiamen(XMN)",
+      "flight": "ZE891",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Nha Trang(CXR)",
@@ -13202,7 +13209,7 @@
       "from": "Seoul(ICN)",
       "to": "Tokyo(NRT)",
       "flight": "ZE601",
-      "flight_time": "—"
+      "flight_time": "1:43"
     },
     {
       "date": "01 Jan 2027",
