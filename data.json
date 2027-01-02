@@ -1,6 +1,13 @@
 {
-  "last_updated": "2027-01-02 08:07:19",
+  "last_updated": "2027-01-02 09:07:38",
   "HL8717": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Busan(PUS)",
+      "to": "Fukuoka(FUK)",
+      "flight": "ZE941",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Taipei(TPE)",
@@ -3256,7 +3263,7 @@
       "from": "Nha Trang(CXR)",
       "to": "Seoul(ICN)",
       "flight": "ZE562",
-      "flight_time": "—"
+      "flight_time": "4:18"
     },
     {
       "date": "01 Jan 2027",
@@ -6375,6 +6382,13 @@
     }
   ],
   "HL8759": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Jeju(CJU)",
+      "to": "Seoul(GMP)",
+      "flight": "ZE206",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Seoul(GMP)",
@@ -9667,6 +9681,13 @@
     }
   ],
   "HL8543": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Yantai(YNT)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE818",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Seoul(ICN)",
