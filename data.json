@@ -1,6 +1,13 @@
 {
-  "last_updated": "2027-01-02 10:07:18",
+  "last_updated": "2027-01-02 11:07:16",
   "HL8717": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Fukuoka(FUK)",
+      "to": "Busan(PUS)",
+      "flight": "ZE942",
+      "flight_time": "—"
+    },
     {
       "date": "02 Jan 2027",
       "from": "Busan(PUS)",
@@ -13204,6 +13211,13 @@
     }
   ],
   "HL8544": [
+    {
+      "date": "02 Jan 2027",
+      "from": "Tokyo(NRT)",
+      "to": "Seoul(ICN)",
+      "flight": "ZE602",
+      "flight_time": "—"
+    },
     {
       "date": "01 Jan 2027",
       "from": "Seoul(ICN)",
