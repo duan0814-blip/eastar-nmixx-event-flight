@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 16:58:49",
+  "last_updated": "2027-01-02 17:07:18",
   "HL8717": [
     {
       "date": "02 Jan 2027",
@@ -6415,7 +6415,7 @@
       "from": "Seoul(GMP)",
       "to": "Jeju(CJU)",
       "flight": "ZE219",
-      "flight_time": "—"
+      "flight_time": "1:05"
     },
     {
       "date": "02 Jan 2027",
@@ -9735,7 +9735,7 @@
       "from": "Okinawa(OKA)",
       "to": "Seoul(ICN)",
       "flight": "ZE632",
-      "flight_time": "—"
+      "flight_time": "1:50"
     },
     {
       "date": "02 Jan 2027",
